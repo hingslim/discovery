@@ -8,7 +8,7 @@ use aux5::{entry, Delay, DelayMs, LedArray, OutputSwitch};
 fn main() -> ! {
     let (mut delay, mut leds): (Delay, LedArray) = aux5::init();
 
-    let half_period = 500_u16;
+    let half_period: u16 = 500;
 
     loop {
         leds[0].on().ok();
