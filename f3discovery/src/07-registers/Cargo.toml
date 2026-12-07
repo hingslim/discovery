@@ -1,7 +1,7 @@
 [package]
 authors = [
-    "Jorge Aparicio <jorge@japaric.io>",
-    "Wink Saville <wink@saville.com",
+  "Jorge Aparicio <jorge@japaric.io>",
+  "Wink Saville <wink@saville.com",
 ]
 edition = "2018"
 name = "registers"
@@ -9,3 +9,4 @@ version = "0.2.0"
 
 [dependencies]
 aux7 = { path = "auxiliary" }
+cortex-m = "0.6.4"
